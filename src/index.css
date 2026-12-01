@@ -1,0 +1,99 @@
+:root {
+  --bg: #0b0e14;
+  --surface: #12161f;
+  --surface-2: #171d29;
+  --border: #232c3d;
+  --text: #e8ecf3;
+  --muted: #8b94a7;
+  --yes: #22c55e;
+  --no: #ef4444;
+  --accent: #a78bfa;
+  --accent-2: #7c3aed;
+  --warn: #f59e0b;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+a { color: var(--accent); }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: 0.5; }
+
+.app { max-width: 1080px; margin: 0 auto; padding: 20px 16px 64px; }
+
+header { display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline; justify-content: space-between; }
+header h1 { font-size: 28px; margin: 0; letter-spacing: -0.5px; }
+header h1 span { color: var(--accent); }
+header p { color: var(--muted); margin: 4px 0 0; max-width: 640px; }
+.badge {
+  display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.08em;
+  color: var(--warn); border: 1px solid var(--warn); border-radius: 999px; padding: 2px 10px;
+}
+
+.wallet {
+  margin-top: 16px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; padding: 14px 16px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center;
+}
+.wallet .addr { font-family: ui-monospace, monospace; font-size: 13px; }
+.wallet .bal { font-size: 14px; }
+.wallet .bal b { font-size: 16px; }
+.wallet .note { color: var(--muted); font-size: 13px; }
+
+.btn {
+  border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+  border-radius: 8px; padding: 8px 14px; font-size: 14px; font-weight: 600;
+}
+.btn.primary { background: var(--accent-2); border-color: var(--accent-2); color: #fff; }
+.btn.yes { background: var(--yes); border-color: var(--yes); color: #04120a; }
+.btn.no { background: var(--no); border-color: var(--no); color: #fff; }
+.btn.small { padding: 5px 10px; font-size: 13px; }
+
+.layout { display: grid; grid-template-columns: 1fr 380px; gap: 16px; margin-top: 16px; }
+@media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+.card h2 { font-size: 16px; margin: 0 0 8px; }
+.card h3 { font-size: 15px; margin: 0 0 6px; }
+
+.market-list { display: flex; flex-direction: column; gap: 10px; }
+.market-item {
+  text-align: left; width: 100%; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; padding: 12px 14px; color: var(--text);
+}
+.market-item:hover { border-color: var(--accent); }
+.market-item.selected { border-color: var(--accent); background: var(--surface-2); }
+.market-item .q { font-size: 15px; font-weight: 600; }
+.market-item .meta { display: flex; gap: 12px; margin-top: 6px; font-size: 13px; color: var(--muted); flex-wrap: wrap; }
+.price-yes { color: var(--yes); font-weight: 700; }
+.price-no { color: var(--no); font-weight: 700; }
+
+.price-bar { display: flex; height: 10px; border-radius: 999px; overflow: hidden; margin: 10px 0 4px; background: var(--no); }
+.price-bar .yes-fill { background: var(--yes); }
+.price-labels { display: flex; justify-content: space-between; font-size: 13px; }
+
+.trade input[type="number"] {
+  width: 100%; background: var(--bg); border: 1px solid var(--border); color: var(--text);
+  border-radius: 8px; padding: 10px 12px; font-size: 16px; margin: 8px 0;
+}
+.trade .row { display: flex; gap: 8px; }
+.trade .row .btn { flex: 1; padding: 10px; }
+.quote { font-size: 13px; color: var(--muted); margin: 8px 0; }
+.quote b { color: var(--text); }
+
+.positions { margin-top: 12px; font-size: 14px; }
+.positions .row { display: flex; gap: 8px; align-items: center; justify-content: space-between; margin-top: 8px; }
+
+.status { font-size: 13px; margin-top: 10px; min-height: 18px; }
+.status.ok { color: var(--yes); }
+.status.err { color: var(--no); }
+.status.info { color: var(--muted); }
+
+footer { margin-top: 32px; color: var(--muted); font-size: 13px; }
+footer code { color: var(--text); }

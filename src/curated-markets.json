@@ -1,0 +1,37 @@
+[
+  {
+    "marketId": "20261201001",
+    "pda": "Cvh5kx5cUhN1d2M55nRdbYTJ4QThbUV4cqemRE59WDVK",
+    "name": "Will SOL close above $150 on Dec 8, 2026?",
+    "endTs": 1796763600,
+    "seedBps": 5000
+  },
+  {
+    "marketId": "20261201002",
+    "pda": "AkeTgATeatKtZBYHx9E7ZKbRuq6jAiZksMNzimg717oK",
+    "name": "Will BTC close above $95,000 on Dec 8, 2026?",
+    "endTs": 1796763600,
+    "seedBps": 5000
+  },
+  {
+    "marketId": "20261201003",
+    "pda": "4CYgBgezHBVXXJG6uoKaBzdwHGhV2g9DZuVR5648WQGW",
+    "name": "Will ETH outperform SOL over the next 7 days?",
+    "endTs": 1796763600,
+    "seedBps": 5000
+  },
+  {
+    "marketId": "20261201004",
+    "pda": "6z3ht2ApMhVimi8PgByJZVxjaQFyFXRodQZP7CcvSD5M",
+    "name": "Will the Solana hackathon get 100+ submissions?",
+    "endTs": 1796763600,
+    "seedBps": 5000
+  },
+  {
+    "marketId": "20261201005",
+    "pda": "BNM3Rzs1sUJ3nJT3KCQFLnQcqeqGXWTm3LxSpYW7PFtd",
+    "name": "Will a prediction market top the hackathon?",
+    "endTs": 1796763600,
+    "seedBps": 5000
+  }
+]
