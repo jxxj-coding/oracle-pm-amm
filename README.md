@@ -1,5 +1,9 @@
 # Oracle — Prediction Markets on Solana Devnet
 
+**Live demo:** https://jxxj-coding.github.io/oracle-pm-amm/
+**Built for:** Solana Foundation — Perps and Prediction Markets hackathon (Dec 2026)
+**Tracks:** Main track + PREDICT Spark bounty (best use of the pm-AMM)
+
 A minimal prediction-market web app built on the **$PREDICT pm-AMM** (Paradigm pm-AMM
 paper) for the Solana Foundation **Perps and Prediction Markets** hackathon.
 Trade YES / NO on real questions with test money, priced by an on-chain automated
